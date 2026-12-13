@@ -1,0 +1,6 @@
+{
+  "name": "Character Creator",
+  "description": "Zamonaviy, interaktiv 3D qahramon yaratish va sozlash veb-ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
